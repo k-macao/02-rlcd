@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 19:04:48",
+  "generated_at": "2026-11-30 19:05:48",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-11-30 19:04:00",
+  "as_of": "2026-11-30 19:05:00",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -171,15 +171,15 @@
       "name": "KOSPI",
       "last": 5221.17,
       "pct": 6.21,
-      "volume": 232091000.0,
-      "turnover": 22932070000000.0,
-      "time": "2026-11-30T20:04:00+09:00",
+      "volume": 255468000.0,
+      "turnover": 25800460000000.0,
+      "time": "2026-11-30T20:05:00+09:00",
       "source": "naver_kr",
       "cells": [
         "5,221.17",
         "+6.21%",
-        "2.32亿",
-        "22.9万亿"
+        "2.55亿",
+        "25.8万亿"
       ]
     },
     {
@@ -188,15 +188,15 @@
       "name": "KOSDAQ",
       "last": 736.55,
       "pct": 3.89,
-      "volume": 500122000.0,
-      "turnover": 6822191000000.0,
-      "time": "2026-11-30T20:04:00+09:00",
+      "volume": 557119000.0,
+      "turnover": 7349902000000.0,
+      "time": "2026-11-30T20:05:00+09:00",
       "source": "naver_kr",
       "cells": [
         "736.55",
         "+3.89%",
-        "5.00亿",
-        "6.82万亿"
+        "5.57亿",
+        "7.35万亿"
       ]
     },
     {
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "c840ff4e57ba8540358042c4a07d1ee271a6ebd9345c8fbf76b83b744001090c",
-  "crc32_bitmap": "7a394d80",
+  "sha256": "1b3e18f3cb694d821c3046ae8c185d2e7ef29f806928b8f0dfd3b94dbd3a2166",
+  "crc32_bitmap": "c2918d42",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
