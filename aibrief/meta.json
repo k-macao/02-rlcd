@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 02:54:23",
+  "generated_at": "2026-12-02 02:55:22",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-02 02:54:00",
+  "as_of": "2026-12-02 02:55:00",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.58,
       "volume": 54674043500.0,
       "turnover": 887296260000.0,
-      "time": "2026-12-01T16:14:28+08:00",
+      "time": "2026-12-01T16:14:27+08:00",
       "source": "tencent",
       "cells": [
         "3,653.22",
@@ -118,14 +118,14 @@
       "market": "美",
       "key": "usDJI",
       "name": "道琼斯",
-      "last": 51019.93,
+      "last": 51021.5,
       "pct": 0.39,
-      "volume": 335767088.0,
+      "volume": 336463552.0,
       "turnover": null,
-      "time": "2026-12-01T13:54:00-05:00",
+      "time": "2026-12-01T13:55:00-05:00",
       "source": "tencent",
       "cells": [
-        "51,019.93",
+        "51,021.50",
         "+0.39%",
         "3.36亿",
         "--"
@@ -135,15 +135,15 @@
       "market": "美",
       "key": "usIXIC",
       "name": "纳斯达克",
-      "last": 24770.86,
-      "pct": 1.19,
-      "volume": 5245316522.0,
+      "last": 24773.12,
+      "pct": 1.2,
+      "volume": 5253745235.0,
       "turnover": null,
-      "time": "2026-12-01T13:54:00-05:00",
+      "time": "2026-12-01T13:55:00-05:00",
       "source": "tencent",
       "cells": [
-        "24,770.86",
-        "+1.19%",
+        "24,773.12",
+        "+1.20%",
         "52.5亿",
         "--"
       ]
@@ -152,15 +152,15 @@
       "market": "美",
       "key": "usINX",
       "name": "标普500",
-      "last": 7404.13,
-      "pct": 0.81,
-      "volume": 1626846327.0,
+      "last": 7404.71,
+      "pct": 0.82,
+      "volume": 1630515660.0,
       "turnover": null,
-      "time": "2026-12-01T13:54:00-05:00",
+      "time": "2026-12-01T13:55:00-05:00",
       "source": "tencent",
       "cells": [
-        "7,404.13",
-        "+0.81%",
+        "7,404.71",
+        "+0.82%",
         "16.3亿",
         "--"
       ]
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "e2a30cbdce8b022403c54994196a77bb3b34b80ae1a7ab597e2642d850141bfc",
-  "crc32_bitmap": "7a316c98",
+  "sha256": "cf567b04dff05d62ea660d096316c1cb602a8d18727ca68ec6ef1bd8a72b255c",
+  "crc32_bitmap": "d2c46b98",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
