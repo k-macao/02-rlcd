@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 16:01:52",
+  "generated_at": "2026-12-01 16:02:52",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-01 16:01:50",
+  "as_of": "2026-12-01 16:02:50",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.58,
       "volume": 54674043500.0,
       "turnover": 887296260000.0,
-      "time": "2026-12-01T16:01:28+08:00",
+      "time": "2026-12-01T16:02:28+08:00",
       "source": "tencent",
       "cells": [
         "3,653.22",
@@ -54,7 +54,7 @@
       "pct": -1.37,
       "volume": 65879516100.0,
       "turnover": 1012268430000.0,
-      "time": "2026-12-01T16:01:15+08:00",
+      "time": "2026-12-01T16:02:15+08:00",
       "source": "tencent",
       "cells": [
         "11,001.46",
@@ -71,7 +71,7 @@
       "pct": -2.88,
       "volume": 20445998900.0,
       "turnover": 503982070000.0,
-      "time": "2026-12-01T16:01:30+08:00",
+      "time": "2026-12-01T16:02:30+08:00",
       "source": "tencent",
       "cells": [
         "2,469.09",
@@ -86,9 +86,9 @@
       "name": "恒生指数",
       "last": 22800.77,
       "pct": -0.44,
-      "volume": 16177251306.0,
-      "turnover": 194308928620.0,
-      "time": "2026-12-01T16:01:50+08:00",
+      "volume": 16178511566.0,
+      "turnover": 194330816760.0,
+      "time": "2026-12-01T16:02:50+08:00",
       "source": "tencent",
       "cells": [
         "22,800.77",
@@ -105,7 +105,7 @@
       "pct": -2.36,
       "volume": 1716800471.0,
       "turnover": 48617700720.0,
-      "time": "2026-12-01T16:01:50+08:00",
+      "time": "2026-12-01T16:02:50+08:00",
       "source": "tencent",
       "cells": [
         "3,585.17",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "17667eab312ee591733b79aa07c3304f8b897e91e158abe31e3c0aaf91a7f6cc",
-  "crc32_bitmap": "fa6b7d88",
+  "sha256": "8cd54ed285c7f1020512948408d66a2b2e64bcd7a6461d8493b5c2c1cc3fa16f",
+  "crc32_bitmap": "d7ae075a",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
