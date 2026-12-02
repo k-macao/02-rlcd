@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 08:05:42",
+  "generated_at": "2026-12-02 08:06:42",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-02 08:05:41",
+  "as_of": "2026-12-02 08:06:41",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.58,
       "volume": 54674043500.0,
       "turnover": 887296260000.0,
-      "time": "2026-12-01T16:14:27+08:00",
+      "time": "2026-12-01T16:14:28+08:00",
       "source": "tencent",
       "cells": [
         "3,653.22",
@@ -169,34 +169,34 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5421.59,
-      "pct": 2.59,
-      "volume": 14551000.0,
-      "turnover": 1339654000000.0,
-      "time": "2026-12-02T09:05:41+09:00",
+      "last": 5416.12,
+      "pct": 2.49,
+      "volume": 16244000.0,
+      "turnover": 1469377000000.0,
+      "time": "2026-12-02T09:06:41+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,421.59",
-        "+2.59%",
-        "1,455万",
-        "1.34万亿"
+        "5,416.12",
+        "+2.49%",
+        "1,624万",
+        "1.47万亿"
       ]
     },
     {
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 747.22,
-      "pct": 2.12,
-      "volume": 44610000.0,
-      "turnover": 466841000000.0,
-      "time": "2026-12-02T09:05:41+09:00",
+      "last": 747.48,
+      "pct": 2.15,
+      "volume": 51381000.0,
+      "turnover": 525903000000.0,
+      "time": "2026-12-02T09:06:41+09:00",
       "source": "naver_kr",
       "cells": [
-        "747.22",
-        "+2.12%",
-        "4,461万",
-        "4,668亿"
+        "747.48",
+        "+2.15%",
+        "5,138万",
+        "5,259亿"
       ]
     },
     {
@@ -224,7 +224,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-02T08:50:42+09:00",
+      "time": "2026-12-02T08:51:42+09:00",
       "source": "naver_jp",
       "cells": [
         "3,905.01",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "4f59d6e8bb061fbc6ec65bcc224a5af121d023b127fee6c9786715339814015b",
-  "crc32_bitmap": "41bc3a52",
+  "sha256": "9e56ceea350c4141ee065b56925e88d2dd3664e7292ea04cd57bcb8c52743e93",
+  "crc32_bitmap": "08f6212f",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
