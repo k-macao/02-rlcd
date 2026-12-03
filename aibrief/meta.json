@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 09:17:07",
+  "generated_at": "2026-12-03 09:18:08",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-03 09:17:05",
+  "as_of": "2026-12-03 09:18:06",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.01,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-03T09:17:00+08:00",
+      "time": "2026-12-03T09:18:00+08:00",
       "source": "tencent",
       "cells": [
         "3,667.47",
@@ -54,7 +54,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-03T09:16:24+08:00",
+      "time": "2026-12-03T09:17:24+08:00",
       "source": "tencent",
       "cells": [
         "11,062.43",
@@ -71,7 +71,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-03T09:16:39+08:00",
+      "time": "2026-12-03T09:17:39+08:00",
       "source": "tencent",
       "cells": [
         "2,484.30",
@@ -88,7 +88,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": 1032609829.9999999,
-      "time": "2026-12-03T09:17:05+08:00",
+      "time": "2026-12-03T09:18:06+08:00",
       "source": "tencent",
       "cells": [
         "22,663.35",
@@ -105,7 +105,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-03T09:17:04+08:00",
+      "time": "2026-12-03T09:18:06+08:00",
       "source": "tencent",
       "cells": [
         "3,540.35",
@@ -169,50 +169,50 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5401.32,
-      "pct": 0.98,
-      "volume": 92495000.0,
-      "turnover": 4668482000000.0,
-      "time": "2026-12-03T10:17:05+09:00",
+      "last": 5398.51,
+      "pct": 0.93,
+      "volume": 93207000.0,
+      "turnover": 4696724000000.0,
+      "time": "2026-12-03T10:18:06+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,401.32",
-        "+0.98%",
-        "9,250万",
-        "4.67万亿"
+        "5,398.51",
+        "+0.93%",
+        "9,321万",
+        "4.70万亿"
       ]
     },
     {
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 746.59,
-      "pct": 1.97,
-      "volume": 249083000.0,
-      "turnover": 2445595000000.0,
-      "time": "2026-12-03T10:17:05+09:00",
+      "last": 747.39,
+      "pct": 2.07,
+      "volume": 251334000.0,
+      "turnover": 2470836000000.0,
+      "time": "2026-12-03T10:18:06+09:00",
       "source": "naver_kr",
       "cells": [
-        "746.59",
-        "+1.97%",
-        "2.49亿",
-        "2.45万亿"
+        "747.39",
+        "+2.07%",
+        "2.51亿",
+        "2.47万亿"
       ]
     },
     {
       "market": "日",
       "key": "N225",
       "name": "日经225",
-      "last": 60994.53,
-      "pct": 0.6,
-      "volume": 554926000.0,
+      "last": 60973.67,
+      "pct": 0.56,
+      "volume": 558235000.0,
       "turnover": null,
-      "time": "2026-12-03T09:15:50+08:00",
+      "time": "2026-12-03T09:16:50+08:00",
       "source": "tencent",
       "cells": [
-        "60,994.53",
-        "+0.60%",
-        "5.55亿",
+        "60,973.67",
+        "+0.56%",
+        "5.58亿",
         "--"
       ]
     },
@@ -220,16 +220,16 @@
       "market": "日",
       "key": "TOPX",
       "name": "东证指数",
-      "last": 3957.39,
-      "pct": 1.03,
-      "volume": 806966000.0,
+      "last": 3956.72,
+      "pct": 1.01,
+      "volume": 811716000.0,
       "turnover": null,
-      "time": "2026-12-03T10:02:06+09:00",
+      "time": "2026-12-03T10:03:06+09:00",
       "source": "naver_jp",
       "cells": [
-        "3,957.39",
-        "+1.03%",
-        "8.07亿",
+        "3,956.72",
+        "+1.01%",
+        "8.12亿",
         "--"
       ]
     }
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "5e8f426529960175d187bd79d5f19760d02a6c9d1f923c6601b2a292adbff6b9",
-  "crc32_bitmap": "cdd7ab93",
+  "sha256": "b11249cc55cd233f7f02bee1612670a3c3e4232d2411bc12ce6abb9e7fb13eea",
+  "crc32_bitmap": "3cdb6d46",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
