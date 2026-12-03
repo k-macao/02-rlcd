@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 16:03:23",
+  "generated_at": "2026-12-03 16:04:23",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-03 16:03:22",
+  "as_of": "2026-12-03 16:04:21",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.1,
       "volume": 44298364200.0,
       "turnover": 728719920000.0,
-      "time": "2026-12-03T16:02:27+08:00",
+      "time": "2026-12-03T16:03:27+08:00",
       "source": "tencent",
       "cells": [
         "3,664.02",
@@ -54,7 +54,7 @@
       "pct": -0.25,
       "volume": 60403983500.0,
       "turnover": 899550390000.0,
-      "time": "2026-12-03T16:02:24+08:00",
+      "time": "2026-12-03T16:03:24+08:00",
       "source": "tencent",
       "cells": [
         "11,035.20",
@@ -71,7 +71,7 @@
       "pct": -0.8,
       "volume": 18335808600.0,
       "turnover": 421724640000.0,
-      "time": "2026-12-03T16:02:39+08:00",
+      "time": "2026-12-03T16:03:39+08:00",
       "source": "tencent",
       "cells": [
         "2,464.51",
@@ -88,7 +88,7 @@
       "pct": -0.7,
       "volume": 10457753173.0,
       "turnover": 164936901550.0,
-      "time": "2026-12-03T16:03:22+08:00",
+      "time": "2026-12-03T16:04:21+08:00",
       "source": "tencent",
       "cells": [
         "22,505.66",
@@ -105,7 +105,7 @@
       "pct": -0.71,
       "volume": 1305659383.0,
       "turnover": 44901540800.0,
-      "time": "2026-12-03T16:03:22+08:00",
+      "time": "2026-12-03T16:04:20+08:00",
       "source": "tencent",
       "cells": [
         "3,515.12",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "002015d47ceba5a7c1bf12638b3cea83b4a9b9f9872f0fd4bf5d1d87a1455683",
-  "crc32_bitmap": "c3144e33",
+  "sha256": "f979ddf53af42179f873f0b8490979d1d580ecb317b4e83db6454536ba193297",
+  "crc32_bitmap": "22399bf5",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
