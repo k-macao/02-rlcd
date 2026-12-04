@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 12:54:35",
+  "generated_at": "2026-12-04 12:55:35",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-04 12:54:34",
+  "as_of": "2026-12-04 12:55:35",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -169,15 +169,15 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5351.51,
-      "pct": -3.02,
-      "volume": 192919000.0,
-      "turnover": 19111176000000.0,
-      "time": "2026-12-04T13:54:34+09:00",
+      "last": 5359.3,
+      "pct": -2.88,
+      "volume": 193306000.0,
+      "turnover": 19144591000000.0,
+      "time": "2026-12-04T13:55:35+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,351.51",
-        "-3.02%",
+        "5,359.30",
+        "-2.88%",
         "1.93亿",
         "19.1万亿"
       ]
@@ -186,17 +186,17 @@
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 722.9,
-      "pct": -4.39,
-      "volume": 569736000.0,
-      "turnover": 7321839000000.0,
-      "time": "2026-12-04T13:54:34+09:00",
+      "last": 723.27,
+      "pct": -4.35,
+      "volume": 570934000.0,
+      "turnover": 7336863000000.0,
+      "time": "2026-12-04T13:55:35+09:00",
       "source": "naver_kr",
       "cells": [
-        "722.90",
-        "-4.39%",
-        "5.70亿",
-        "7.32万亿"
+        "723.27",
+        "-4.35%",
+        "5.71亿",
+        "7.34万亿"
       ]
     },
     {
@@ -205,7 +205,7 @@
       "name": "日经225",
       "last": 60329.25,
       "pct": -2.08,
-      "volume": 1548846000.0,
+      "volume": 1552160000.0,
       "turnover": null,
       "time": "2026-12-04T12:53:55+08:00",
       "source": "tencent",
@@ -220,16 +220,16 @@
       "market": "日",
       "key": "TOPX",
       "name": "东证指数",
-      "last": 3945.73,
+      "last": 3945.77,
       "pct": -1.0,
-      "volume": 2154782000.0,
+      "volume": 2158502000.0,
       "turnover": null,
-      "time": "2026-12-04T13:39:35+09:00",
+      "time": "2026-12-04T13:40:35+09:00",
       "source": "naver_jp",
       "cells": [
-        "3,945.73",
+        "3,945.77",
         "-1.00%",
-        "21.5亿",
+        "21.6亿",
         "--"
       ]
     }
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "c001162a79c46231ad187438f0e3fc6fc62c30ef713bbf0e714ee86ce9991b35",
-  "crc32_bitmap": "deb59cd3",
+  "sha256": "3ea51e14aac1088db54266836e203bcca7017098a707d61def7fd50a4de50fe9",
+  "crc32_bitmap": "47beeaf0",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
