@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 07:15:43",
+  "generated_at": "2026-12-08 07:16:43",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-08 07:15:42",
+  "as_of": "2026-12-08 07:16:42",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -173,7 +173,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-08T08:15:42+09:00",
+      "time": "2026-12-08T08:16:42+09:00",
       "source": "naver_kr",
       "cells": [
         "5,223.94",
@@ -190,7 +190,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-08T08:15:42+09:00",
+      "time": "2026-12-08T08:16:42+09:00",
       "source": "naver_kr",
       "cells": [
         "707.27",
@@ -224,7 +224,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-08T08:00:42+09:00",
+      "time": "2026-12-08T08:01:42+09:00",
       "source": "naver_jp",
       "cells": [
         "3,892.88",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "4bf2093ebbe196a1a227300b078eb86bb2258f1b386c2544b650698e748162a3",
-  "crc32_bitmap": "6591cf6d",
+  "sha256": "cec1ed817364d688a11c9155e11e1b5cacfec4d0b9d3c0d9e6e626c1017e79a0",
+  "crc32_bitmap": "180c2dc4",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
