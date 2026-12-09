@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 05:37:58",
+  "generated_at": "2026-12-10 05:38:58",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-10 05:37:30",
+  "as_of": "2026-12-10 05:38:30",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -137,14 +137,14 @@
       "name": "纳斯达克",
       "last": 24063.38,
       "pct": 0.16,
-      "volume": 7772959127.0,
+      "volume": 7775244294.0,
       "turnover": null,
-      "time": "2026-12-09T16:37:30-05:00",
+      "time": "2026-12-09T16:38:30-05:00",
       "source": "tencent",
       "cells": [
         "24,063.38",
         "+0.16%",
-        "77.7亿",
+        "77.8亿",
         "--"
       ]
     },
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "d115071bcee86eca7f9a4254d322ee563a2f193b0a185d12f3c890577c13c73a",
-  "crc32_bitmap": "4400f9cf",
+  "sha256": "6680ace19d6aae35da3b76330eb1937d6e0de9a32b217b0e0962f33b49748f85",
+  "crc32_bitmap": "6e5aae5b",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
