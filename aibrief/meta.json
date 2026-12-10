@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 15:48:31",
+  "generated_at": "2026-12-10 15:49:31",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-10 15:48:30",
+  "as_of": "2026-12-10 15:49:30",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": 0.49,
       "volume": 47340996600.0,
       "turnover": 803781370000.0,
-      "time": "2026-12-10T15:48:27+08:00",
+      "time": "2026-12-10T15:49:27+08:00",
       "source": "tencent",
       "cells": [
         "3,652.71",
@@ -54,7 +54,7 @@
       "pct": 1.2,
       "volume": 57952211100.0,
       "turnover": 863494510000.0,
-      "time": "2026-12-10T15:47:30+08:00",
+      "time": "2026-12-10T15:48:30+08:00",
       "source": "tencent",
       "cells": [
         "10,795.10",
@@ -71,7 +71,7 @@
       "pct": 1.52,
       "volume": 16276746800.0,
       "turnover": 396884220000.0,
-      "time": "2026-12-10T15:47:45+08:00",
+      "time": "2026-12-10T15:48:45+08:00",
       "source": "tencent",
       "cells": [
         "2,339.31",
@@ -84,34 +84,34 @@
       "market": "港",
       "key": "hkHSI",
       "name": "恒生指数",
-      "last": 22454.62,
-      "pct": 0.05,
-      "volume": 9231348688.0,
-      "turnover": 165464403370.0,
-      "time": "2026-12-10T15:48:30+08:00",
+      "last": 22462.23,
+      "pct": 0.08,
+      "volume": 9279624168.0,
+      "turnover": 166073739080.0,
+      "time": "2026-12-10T15:49:30+08:00",
       "source": "tencent",
       "cells": [
-        "22,454.62",
-        "+0.05%",
-        "92.3亿",
-        "1,655亿"
+        "22,462.23",
+        "+0.08%",
+        "92.8亿",
+        "1,661亿"
       ]
     },
     {
       "market": "港",
       "key": "hkHSTECH",
       "name": "恒生科技",
-      "last": 3553.51,
-      "pct": 0.87,
-      "volume": 1220169917.0,
-      "turnover": 49671492210.0,
-      "time": "2026-12-10T15:48:30+08:00",
+      "last": 3555.95,
+      "pct": 0.93,
+      "volume": 1225263007.0,
+      "turnover": 49859633260.0,
+      "time": "2026-12-10T15:49:30+08:00",
       "source": "tencent",
       "cells": [
-        "3,553.51",
-        "+0.87%",
-        "12.2亿",
-        "497亿"
+        "3,555.95",
+        "+0.93%",
+        "12.3亿",
+        "499亿"
       ]
     },
     {
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "1deba5b01b367bb5b9a11ff93df41569be6619d5acdc1f1ee10dd1b02eea991d",
-  "crc32_bitmap": "e34f0d7b",
+  "sha256": "3f85c804f1c4e8f5792c73ec2aa78d2ee840b72eeb3be18bd4eb3d80f9d8ad61",
+  "crc32_bitmap": "ce72539c",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
