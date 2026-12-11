@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 09:16:37",
+  "generated_at": "2026-12-11 09:17:34",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-11 09:16:35",
+  "as_of": "2026-12-11 09:17:34",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.08,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-11T09:16:03+08:00",
+      "time": "2026-12-11T09:17:00+08:00",
       "source": "tencent",
       "cells": [
         "3,649.64",
@@ -54,7 +54,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-11T09:16:12+08:00",
+      "time": "2026-12-11T09:17:12+08:00",
       "source": "tencent",
       "cells": [
         "10,795.10",
@@ -71,7 +71,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-11T09:16:27+08:00",
+      "time": "2026-12-11T09:17:27+08:00",
       "source": "tencent",
       "cells": [
         "2,339.31",
@@ -88,7 +88,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": 596212510.0,
-      "time": "2026-12-11T09:16:35+08:00",
+      "time": "2026-12-11T09:17:33+08:00",
       "source": "tencent",
       "cells": [
         "22,424.43",
@@ -105,7 +105,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-11T09:16:34+08:00",
+      "time": "2026-12-11T09:17:32+08:00",
       "source": "tencent",
       "cells": [
         "3,549.10",
@@ -169,34 +169,34 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5161.6,
-      "pct": -3.54,
-      "volume": 60608000.0,
-      "turnover": 4079098000000.0,
-      "time": "2026-12-11T10:16:35+09:00",
+      "last": 5164.87,
+      "pct": -3.48,
+      "volume": 61097000.0,
+      "turnover": 4102646000000.0,
+      "time": "2026-12-11T10:17:34+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,161.60",
-        "-3.54%",
-        "6,061万",
-        "4.08万亿"
+        "5,164.87",
+        "-3.48%",
+        "6,110万",
+        "4.10万亿"
       ]
     },
     {
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 716.43,
-      "pct": -2.36,
-      "volume": 212959000.0,
-      "turnover": 2841615000000.0,
-      "time": "2026-12-11T10:16:35+09:00",
+      "last": 716.86,
+      "pct": -2.31,
+      "volume": 214085000.0,
+      "turnover": 2858982000000.0,
+      "time": "2026-12-11T10:17:34+09:00",
       "source": "naver_kr",
       "cells": [
-        "716.43",
-        "-2.36%",
-        "2.13亿",
-        "2.84万亿"
+        "716.86",
+        "-2.31%",
+        "2.14亿",
+        "2.86万亿"
       ]
     },
     {
@@ -205,14 +205,14 @@
       "name": "日经225",
       "last": 58053.29,
       "pct": -2.94,
-      "volume": 763710000.0,
+      "volume": 769577000.0,
       "turnover": null,
       "time": "2026-12-11T09:15:55+08:00",
       "source": "tencent",
       "cells": [
         "58,053.29",
         "-2.94%",
-        "7.64亿",
+        "7.70亿",
         "--"
       ]
     },
@@ -220,15 +220,15 @@
       "market": "日",
       "key": "TOPX",
       "name": "东证指数",
-      "last": 3814.61,
-      "pct": -2.05,
-      "volume": 1097019000.0,
+      "last": 3813.91,
+      "pct": -2.07,
+      "volume": 1102883000.0,
       "turnover": null,
-      "time": "2026-12-11T10:01:35+09:00",
+      "time": "2026-12-11T10:02:34+09:00",
       "source": "naver_jp",
       "cells": [
-        "3,814.61",
-        "-2.05%",
+        "3,813.91",
+        "-2.07%",
         "11.0亿",
         "--"
       ]
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "aba88b8039935c3b86222af49c5fcf9519be21db34cba711349f40793cd1d1c7",
-  "crc32_bitmap": "298c5901",
+  "sha256": "efc6ef50e957b02cc17fde2d28cc6a3831598960e5e1ec67849c8b6bfcb5b742",
+  "crc32_bitmap": "a96c75c9",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
