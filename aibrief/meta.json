@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 07:49:03",
+  "generated_at": "2026-12-14 07:50:03",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-14 07:49:01",
+  "as_of": "2026-12-14 07:50:01",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -169,34 +169,34 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5064.32,
-      "pct": 0.0,
-      "volume": null,
-      "turnover": null,
-      "time": "2026-12-14T08:49:01+09:00",
+      "last": 5082.96,
+      "pct": 0.37,
+      "volume": 194000.0,
+      "turnover": 5742000000.0,
+      "time": "2026-12-14T08:50:01+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,064.32",
-        "0.00%",
-        "--",
-        "--"
+        "5,082.96",
+        "+0.37%",
+        "19.4万",
+        "57.4亿"
       ]
     },
     {
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 707.88,
-      "pct": 0.0,
-      "volume": null,
-      "turnover": null,
-      "time": "2026-12-14T08:49:01+09:00",
+      "last": 710.64,
+      "pct": 0.39,
+      "volume": 1144000.0,
+      "turnover": 11772000000.0,
+      "time": "2026-12-14T08:50:01+09:00",
       "source": "naver_kr",
       "cells": [
-        "707.88",
-        "0.00%",
-        "--",
-        "--"
+        "710.64",
+        "+0.39%",
+        "114万",
+        "118亿"
       ]
     },
     {
@@ -224,7 +224,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-14T08:34:02+09:00",
+      "time": "2026-12-14T08:35:02+09:00",
       "source": "naver_jp",
       "cells": [
         "3,779.24",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "4b6a498ba6848c216056c0aab79764f3dfb7bd6b6db838ea0678215d752decf4",
-  "crc32_bitmap": "99e2cd68",
+  "sha256": "093824c6edd7f994a9545c66fc8cee00a55ef9c2de56359cdcc46482cbe77dfe",
+  "crc32_bitmap": "02c6d6cb",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
