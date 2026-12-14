@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 09:11:17",
+  "generated_at": "2026-12-14 09:12:17",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-14 09:11:16",
+  "as_of": "2026-12-14 09:12:16",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.01,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-14T09:11:00+08:00",
+      "time": "2026-12-14T09:12:00+08:00",
       "source": "tencent",
       "cells": [
         "3,628.82",
@@ -54,7 +54,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-14T09:10:36+08:00",
+      "time": "2026-12-14T09:11:36+08:00",
       "source": "tencent",
       "cells": [
         "10,684.36",
@@ -71,7 +71,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-14T09:10:51+08:00",
+      "time": "2026-12-14T09:11:51+08:00",
       "source": "tencent",
       "cells": [
         "2,316.96",
@@ -88,7 +88,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": 806172230.0,
-      "time": "2026-12-14T09:11:15+08:00",
+      "time": "2026-12-14T09:12:15+08:00",
       "source": "tencent",
       "cells": [
         "22,227.41",
@@ -105,7 +105,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-14T09:11:14+08:00",
+      "time": "2026-12-14T09:12:14+08:00",
       "source": "tencent",
       "cells": [
         "3,560.25",
@@ -169,34 +169,34 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5179.99,
-      "pct": 2.28,
-      "volume": 52021000.0,
-      "turnover": 3504036000000.0,
-      "time": "2026-12-14T10:11:16+09:00",
+      "last": 5176.65,
+      "pct": 2.22,
+      "volume": 52553000.0,
+      "turnover": 3534486000000.0,
+      "time": "2026-12-14T10:12:16+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,179.99",
-        "+2.28%",
-        "5,202万",
-        "3.50万亿"
+        "5,176.65",
+        "+2.22%",
+        "5,255万",
+        "3.53万亿"
       ]
     },
     {
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 733.69,
-      "pct": 3.65,
-      "volume": 230642000.0,
-      "turnover": 2840306000000.0,
-      "time": "2026-12-14T10:11:16+09:00",
+      "last": 733.24,
+      "pct": 3.58,
+      "volume": 232639000.0,
+      "turnover": 2864772000000.0,
+      "time": "2026-12-14T10:12:16+09:00",
       "source": "naver_kr",
       "cells": [
-        "733.69",
-        "+3.65%",
-        "2.31亿",
-        "2.84万亿"
+        "733.24",
+        "+3.58%",
+        "2.33亿",
+        "2.86万亿"
       ]
     },
     {
@@ -205,14 +205,14 @@
       "name": "日经225",
       "last": 58949.67,
       "pct": 2.41,
-      "volume": 487732000.0,
+      "volume": 491666000.0,
       "turnover": null,
       "time": "2026-12-14T09:10:40+08:00",
       "source": "tencent",
       "cells": [
         "58,949.67",
         "+2.41%",
-        "4.88亿",
+        "4.92亿",
         "--"
       ]
     },
@@ -220,16 +220,16 @@
       "market": "日",
       "key": "TOPX",
       "name": "东证指数",
-      "last": 3817.76,
-      "pct": 1.02,
-      "volume": 733688000.0,
+      "last": 3818.86,
+      "pct": 1.05,
+      "volume": 738383000.0,
       "turnover": null,
-      "time": "2026-12-14T09:56:14+09:00",
+      "time": "2026-12-14T09:57:17+09:00",
       "source": "naver_jp",
       "cells": [
-        "3,817.76",
-        "+1.02%",
-        "7.34亿",
+        "3,818.86",
+        "+1.05%",
+        "7.38亿",
         "--"
       ]
     }
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "a10e54a6861a8c5f77489cbf6d85eb9c685cd23fd69ace746d948d9ce532e8b4",
-  "crc32_bitmap": "da12599b",
+  "sha256": "4a5f7527af290d0fd5d1fc24523ce161675a7c67d9b73f0d1f9053e2b961b424",
+  "crc32_bitmap": "e0172527",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
