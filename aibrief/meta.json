@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 15:59:30",
+  "generated_at": "2026-12-14 16:00:30",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-14 15:59:28",
+  "as_of": "2026-12-14 16:00:28",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -54,7 +54,7 @@
       "pct": 0.6,
       "volume": 58441273400.0,
       "turnover": 775112690000.0,
-      "time": "2026-12-14T15:58:36+08:00",
+      "time": "2026-12-14T15:59:36+08:00",
       "source": "tencent",
       "cells": [
         "10,748.88",
@@ -71,7 +71,7 @@
       "pct": 0.25,
       "volume": 15380379500.0,
       "turnover": 333085630000.0,
-      "time": "2026-12-14T15:58:51+08:00",
+      "time": "2026-12-14T15:59:51+08:00",
       "source": "tencent",
       "cells": [
         "2,322.64",
@@ -84,34 +84,34 @@
       "market": "港",
       "key": "hkHSI",
       "name": "恒生指数",
-      "last": 22317.45,
+      "last": 22318.45,
       "pct": 0.41,
-      "volume": 10651157027.0,
-      "turnover": 164858001370.0,
-      "time": "2026-12-14T15:59:28+08:00",
+      "volume": 10680609604.0,
+      "turnover": 165178859170.0,
+      "time": "2026-12-14T16:00:28+08:00",
       "source": "tencent",
       "cells": [
-        "22,317.45",
+        "22,318.45",
         "+0.41%",
         "107亿",
-        "1,649亿"
+        "1,652亿"
       ]
     },
     {
       "market": "港",
       "key": "hkHSTECH",
       "name": "恒生科技",
-      "last": 3629.17,
-      "pct": 1.94,
-      "volume": 1382297384.0,
-      "turnover": 53631981449.99999,
-      "time": "2026-12-14T15:59:28+08:00",
+      "last": 3630.13,
+      "pct": 1.96,
+      "volume": 1385665524.0,
+      "turnover": 53739446220.00001,
+      "time": "2026-12-14T16:00:28+08:00",
       "source": "tencent",
       "cells": [
-        "3,629.17",
-        "+1.94%",
-        "13.8亿",
-        "536亿"
+        "3,630.13",
+        "+1.96%",
+        "13.9亿",
+        "537亿"
       ]
     },
     {
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "2d8ea933216cd3c0404b39a1cb1e5d7465d64d3274c382ae750cb308e0785ece",
-  "crc32_bitmap": "41f42654",
+  "sha256": "4a7e7dc7ba4adf80fdf1276db44c6e998226b985eb6b119f1d2f5226f19969e2",
+  "crc32_bitmap": "2505ed10",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
