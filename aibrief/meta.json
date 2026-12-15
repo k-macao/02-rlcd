@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 16:01:35",
+  "generated_at": "2026-12-15 16:02:34",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-15 16:01:33",
+  "as_of": "2026-12-15 16:02:34",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.14,
       "volume": 44248335700.0,
       "turnover": 649506500000.0,
-      "time": "2026-12-15T16:01:27+08:00",
+      "time": "2026-12-15T16:02:27+08:00",
       "source": "tencent",
       "cells": [
         "3,627.56",
@@ -54,7 +54,7 @@
       "pct": 0.21,
       "volume": 50493070900.0,
       "turnover": 702039320000.0,
-      "time": "2026-12-15T16:01:12+08:00",
+      "time": "2026-12-15T16:02:12+08:00",
       "source": "tencent",
       "cells": [
         "10,771.87",
@@ -71,7 +71,7 @@
       "pct": 0.28,
       "volume": 13808364200.0,
       "turnover": 310105610000.0,
-      "time": "2026-12-15T16:01:27+08:00",
+      "time": "2026-12-15T16:02:27+08:00",
       "source": "tencent",
       "cells": [
         "2,329.16",
@@ -86,9 +86,9 @@
       "name": "恒生指数",
       "last": 22125.88,
       "pct": -0.92,
-      "volume": 9023770591.0,
-      "turnover": 157096547840.0,
-      "time": "2026-12-15T16:01:33+08:00",
+      "volume": 9023770816.0,
+      "turnover": 157096549000.0,
+      "time": "2026-12-15T16:02:34+08:00",
       "source": "tencent",
       "cells": [
         "22,125.88",
@@ -105,7 +105,7 @@
       "pct": -1.02,
       "volume": 1026740127.0,
       "turnover": 46381666440.0,
-      "time": "2026-12-15T16:01:32+08:00",
+      "time": "2026-12-15T16:02:34+08:00",
       "source": "tencent",
       "cells": [
         "3,595.74",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "641ec469097451d24c9ce37383f69ce95b3dc70d6fd56d32182cf286e6e7f29f",
-  "crc32_bitmap": "ed09dcf4",
+  "sha256": "9196aaf6598f7cd17b12529d24f9927229a4eef38c5cde845e51aba74f217ef8",
+  "crc32_bitmap": "c0cca626",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
