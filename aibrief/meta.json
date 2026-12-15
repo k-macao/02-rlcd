@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 06:25:33",
+  "generated_at": "2026-12-16 07:03:33",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-16 06:15:59",
+  "as_of": "2026-12-16 07:03:32",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -137,7 +137,7 @@
       "name": "纳斯达克",
       "last": 23106.43,
       "pct": -0.87,
-      "volume": 8685024573.0,
+      "volume": 8690359358.0,
       "turnover": null,
       "time": "2026-12-15T17:15:59-05:00",
       "source": "tencent",
@@ -170,16 +170,16 @@
       "key": "KOSPI",
       "name": "KOSPI",
       "last": 5010.04,
-      "pct": -2.36,
-      "volume": 232421000.0,
-      "turnover": 17036864000000.0,
-      "time": "2026-12-15T20:15:00+09:00",
+      "pct": 0.0,
+      "volume": null,
+      "turnover": null,
+      "time": "2026-12-16T08:03:32+09:00",
       "source": "naver_kr",
       "cells": [
         "5,010.04",
-        "-2.36%",
-        "2.32亿",
-        "17.0万亿"
+        "0.00%",
+        "--",
+        "--"
       ]
     },
     {
@@ -187,16 +187,16 @@
       "key": "KOSDAQ",
       "name": "KOSDAQ",
       "last": 740.52,
-      "pct": 0.86,
-      "volume": 506972000.0,
-      "turnover": 7214763000000.0,
-      "time": "2026-12-15T20:15:00+09:00",
+      "pct": 0.0,
+      "volume": null,
+      "turnover": null,
+      "time": "2026-12-16T08:03:32+09:00",
       "source": "naver_kr",
       "cells": [
         "740.52",
-        "+0.86%",
-        "5.07亿",
-        "7.21万亿"
+        "0.00%",
+        "--",
+        "--"
       ]
     },
     {
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "40b7132c24cae88e208d8986f687b8c5feeee06e7cd024adf350f6f8582574c8",
-  "crc32_bitmap": "2f8f0019",
+  "sha256": "d6a2341449ba3fb851008b972aff96b61b60fb28c644bad201cca559fb39f358",
+  "crc32_bitmap": "89d79a16",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
