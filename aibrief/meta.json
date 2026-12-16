@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 22:25:18",
+  "generated_at": "2026-12-16 22:26:18",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -119,15 +119,15 @@
       "key": "usDJI",
       "name": "道琼斯",
       "last": 47713.51,
-      "pct": -1.62,
-      "volume": 648661900.0,
+      "pct": 0.0,
+      "volume": null,
       "turnover": null,
-      "time": "2026-12-15T16:35:06-05:00",
+      "time": "2026-12-16T09:30:00-05:00",
       "source": "tencent",
       "cells": [
         "47,713.51",
-        "-1.62%",
-        "6.49亿",
+        "0.00%",
+        "--",
         "--"
       ]
     },
@@ -153,15 +153,15 @@
       "key": "usINX",
       "name": "标普500",
       "last": 6893.46,
-      "pct": -1.3,
-      "volume": 3542142672.0,
+      "pct": 0.0,
+      "volume": null,
       "turnover": null,
-      "time": "2026-12-15T16:34:59-05:00",
+      "time": "2026-12-16T09:30:00-05:00",
       "source": "tencent",
       "cells": [
         "6,893.46",
-        "-1.30%",
-        "35.4亿",
+        "0.00%",
+        "--",
         "--"
       ]
     },
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "d20a8d0da3a890bd53979a884d85e33c61893f1aa92b59c97c0f05dbd8e00a94",
-  "crc32_bitmap": "f750c5c6",
+  "sha256": "fb77ac059907c7b8e62ca5a8567e7dc9dcace09117d2f6e41316c58704eec0c1",
+  "crc32_bitmap": "4de3975b",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
