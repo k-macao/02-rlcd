@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 12:52:50",
+  "generated_at": "2026-12-16 12:53:50",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-16 12:52:50",
+  "as_of": "2026-12-16 12:53:48",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -169,49 +169,49 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5041.86,
-      "pct": 0.64,
-      "volume": 175755000.0,
-      "turnover": 10140310000000.0,
-      "time": "2026-12-16T13:52:50+09:00",
+      "last": 5040.26,
+      "pct": 0.6,
+      "volume": 176333000.0,
+      "turnover": 10160424000000.0,
+      "time": "2026-12-16T13:53:48+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,041.86",
-        "+0.64%",
+        "5,040.26",
+        "+0.60%",
         "1.76亿",
-        "10.1万亿"
+        "10.2万亿"
       ]
     },
     {
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 732.05,
-      "pct": -1.14,
-      "volume": 415887000.0,
-      "turnover": 5920201000000.0,
-      "time": "2026-12-16T13:52:50+09:00",
+      "last": 731.99,
+      "pct": -1.15,
+      "volume": 417768000.0,
+      "turnover": 5932691000000.0,
+      "time": "2026-12-16T13:53:48+09:00",
       "source": "naver_kr",
       "cells": [
-        "732.05",
-        "-1.14%",
-        "4.16亿",
-        "5.92万亿"
+        "731.99",
+        "-1.15%",
+        "4.18亿",
+        "5.93万亿"
       ]
     },
     {
       "market": "日",
       "key": "N225",
       "name": "日经225",
-      "last": 58180.8,
-      "pct": -0.03,
-      "volume": 1141431000.0,
+      "last": 58198.86,
+      "pct": 0.0,
+      "volume": 1143474000.0,
       "turnover": null,
-      "time": "2026-12-16T12:51:50+08:00",
+      "time": "2026-12-16T12:53:12+08:00",
       "source": "tencent",
       "cells": [
-        "58,180.80",
-        "-0.03%",
+        "58,198.86",
+        "0.00%",
         "11.4亿",
         "--"
       ]
@@ -220,15 +220,15 @@
       "market": "日",
       "key": "TOPX",
       "name": "东证指数",
-      "last": 3756.25,
-      "pct": -0.78,
-      "volume": 1746445000.0,
+      "last": 3756.68,
+      "pct": -0.77,
+      "volume": 1749178000.0,
       "turnover": null,
-      "time": "2026-12-16T13:37:50+09:00",
+      "time": "2026-12-16T13:38:49+09:00",
       "source": "naver_jp",
       "cells": [
-        "3,756.25",
-        "-0.78%",
+        "3,756.68",
+        "-0.77%",
         "17.5亿",
         "--"
       ]
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "8f53129eeefff01b25eef79d1b69ee13457788660641e8cb2b3220aafacbc507",
-  "crc32_bitmap": "ce544603",
+  "sha256": "a91540bac8c185db87f18cae1fe5737fe9557b7def693b8406af80cef3fe3835",
+  "crc32_bitmap": "4f18098a",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
