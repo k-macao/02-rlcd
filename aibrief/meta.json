@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 06:29:30",
+  "generated_at": "2026-12-17 07:04:30",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-17 06:15:59",
+  "as_of": "2026-12-17 07:04:29",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -137,7 +137,7 @@
       "name": "纳斯达克",
       "last": 23448.5,
       "pct": 1.48,
-      "volume": 8587461073.0,
+      "volume": 8589333335.0,
       "turnover": null,
       "time": "2026-12-16T17:15:59-05:00",
       "source": "tencent",
@@ -170,16 +170,16 @@
       "key": "KOSPI",
       "name": "KOSPI",
       "last": 5039.69,
-      "pct": 0.59,
-      "volume": 252765000.0,
-      "turnover": 15053438000000.0,
-      "time": "2026-12-16T20:15:00+09:00",
+      "pct": 0.0,
+      "volume": null,
+      "turnover": null,
+      "time": "2026-12-17T08:04:29+09:00",
       "source": "naver_kr",
       "cells": [
         "5,039.69",
-        "+0.59%",
-        "2.53亿",
-        "15.1万亿"
+        "0.00%",
+        "--",
+        "--"
       ]
     },
     {
@@ -187,16 +187,16 @@
       "key": "KOSDAQ",
       "name": "KOSDAQ",
       "last": 732.52,
-      "pct": -1.08,
-      "volume": 545837000.0,
-      "turnover": 7758776000000.0,
-      "time": "2026-12-16T20:15:00+09:00",
+      "pct": 0.0,
+      "volume": null,
+      "turnover": null,
+      "time": "2026-12-17T08:04:29+09:00",
       "source": "naver_kr",
       "cells": [
         "732.52",
-        "-1.08%",
-        "5.46亿",
-        "7.76万亿"
+        "0.00%",
+        "--",
+        "--"
       ]
     },
     {
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "45f9b5f7825bff4ee37dd4ac3b453b02536d97b6af2310ac6fb5ee0635ee3b93",
-  "crc32_bitmap": "695b9c9c",
+  "sha256": "8750211222d082656a8c557e2c08d47d92993169ca8213a8c8ee5ddb3e89b210",
+  "crc32_bitmap": "9deaaa08",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
