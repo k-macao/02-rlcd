@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 05:00:41",
+  "generated_at": "2026-12-18 05:01:40",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-18 05:00:21",
+  "as_of": "2026-12-18 05:01:20",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -120,14 +120,14 @@
       "name": "道琼斯",
       "last": 48974.59,
       "pct": 2.21,
-      "volume": 743706765.0,
+      "volume": 764759278.0,
       "turnover": null,
-      "time": "2026-12-17T16:00:21-05:00",
+      "time": "2026-12-17T16:01:20-05:00",
       "source": "tencent",
       "cells": [
         "48,974.59",
         "+2.21%",
-        "7.44亿",
+        "7.65亿",
         "--"
       ]
     },
@@ -137,14 +137,14 @@
       "name": "纳斯达克",
       "last": 24420.18,
       "pct": 4.14,
-      "volume": 6986397814.0,
+      "volume": 7019254936.0,
       "turnover": null,
-      "time": "2026-12-17T16:00:01-05:00",
+      "time": "2026-12-17T16:01:00-05:00",
       "source": "tencent",
       "cells": [
         "24,420.18",
         "+4.14%",
-        "69.9亿",
+        "70.2亿",
         "--"
       ]
     },
@@ -152,16 +152,16 @@
       "market": "美",
       "key": "usINX",
       "name": "标普500",
-      "last": 7196.86,
+      "last": 7196.83,
       "pct": 3.19,
-      "volume": 3458904583.0,
+      "volume": 3529341492.0,
       "turnover": null,
-      "time": "2026-12-17T16:00:21-05:00",
+      "time": "2026-12-17T16:01:20-05:00",
       "source": "tencent",
       "cells": [
-        "7,196.86",
+        "7,196.83",
         "+3.19%",
-        "34.6亿",
+        "35.3亿",
         "--"
       ]
     },
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "97558614f122dd3ba1f80426ca394662027a6634779d4d426d4f2209ea4b5667",
-  "crc32_bitmap": "9c5f3a2f",
+  "sha256": "489e4664bf99532da7426edd70cfd277045a2a0eb2c6eba7f5b04c4d77bcae2a",
+  "crc32_bitmap": "ff6a67ef",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
