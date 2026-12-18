@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 05:09:07",
+  "generated_at": "2026-12-19 05:10:07",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-19 05:09:00",
+  "as_of": "2026-12-19 05:10:00",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -120,14 +120,14 @@
       "name": "道琼斯",
       "last": 49574.63,
       "pct": 1.23,
-      "volume": 1138030159.0,
+      "volume": 1145743880.0,
       "turnover": null,
-      "time": "2026-12-18T16:09:00-05:00",
+      "time": "2026-12-18T16:10:00-05:00",
       "source": "tencent",
       "cells": [
         "49,574.63",
         "+1.23%",
-        "11.4亿",
+        "11.5亿",
         "--"
       ]
     },
@@ -137,9 +137,9 @@
       "name": "纳斯达克",
       "last": 24888.18,
       "pct": 1.92,
-      "volume": 11963078471.0,
+      "volume": 11979039273.0,
       "turnover": null,
-      "time": "2026-12-18T16:09:00-05:00",
+      "time": "2026-12-18T16:10:00-05:00",
       "source": "tencent",
       "cells": [
         "24,888.18",
@@ -154,14 +154,14 @@
       "name": "标普500",
       "last": 7301.33,
       "pct": 1.46,
-      "volume": 6383847070.0,
+      "volume": 6395969398.0,
       "turnover": null,
-      "time": "2026-12-18T16:09:00-05:00",
+      "time": "2026-12-18T16:10:00-05:00",
       "source": "tencent",
       "cells": [
         "7,301.33",
         "+1.46%",
-        "63.8亿",
+        "64.0亿",
         "--"
       ]
     },
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "05a60a60e9f067786393b6dcb83ecd1398513318d93ff2be01c5698cf311c930",
-  "crc32_bitmap": "b03c17dc",
+  "sha256": "3846b231d4fc81444bb61e82817939d4515b58974e23709d2e8467d27d7b8d4a",
+  "crc32_bitmap": "fcefeae2",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
