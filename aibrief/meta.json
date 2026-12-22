@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 07:50:03",
+  "generated_at": "2026-12-23 07:51:03",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-23 07:50:02",
+  "as_of": "2026-12-23 07:51:01",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -169,34 +169,34 @@
       "market": "韩",
       "key": "KOSPI",
       "name": "KOSPI",
-      "last": 5157.99,
-      "pct": -0.3,
-      "volume": 79000.0,
-      "turnover": 3650000000.0,
-      "time": "2026-12-23T08:50:02+09:00",
+      "last": 5283.48,
+      "pct": 2.13,
+      "volume": 455000.0,
+      "turnover": 76725000000.0,
+      "time": "2026-12-23T08:51:01+09:00",
       "source": "naver_kr",
       "cells": [
-        "5,157.99",
-        "-0.30%",
-        "7.90万",
-        "36.5亿"
+        "5,283.48",
+        "+2.13%",
+        "45.5万",
+        "767亿"
       ]
     },
     {
       "market": "韩",
       "key": "KOSDAQ",
       "name": "KOSDAQ",
-      "last": 736.49,
-      "pct": -1.05,
-      "volume": 940000.0,
-      "turnover": 13460000000.0,
-      "time": "2026-12-23T08:50:02+09:00",
+      "last": 740.76,
+      "pct": -0.47,
+      "volume": 1171000.0,
+      "turnover": 17670000000.0,
+      "time": "2026-12-23T08:51:01+09:00",
       "source": "naver_kr",
       "cells": [
-        "736.49",
-        "-1.05%",
-        "94.0万",
-        "135亿"
+        "740.76",
+        "-0.47%",
+        "117万",
+        "177亿"
       ]
     },
     {
@@ -224,7 +224,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-23T08:35:03+09:00",
+      "time": "2026-12-23T08:36:02+09:00",
       "source": "naver_jp",
       "cells": [
         "3,921.51",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "f528475d75d27723843fbb270bfc0cdf499e5b76e9dd09eb3295cb7dcb7ce40e",
-  "crc32_bitmap": "d203649b",
+  "sha256": "c22eb8bac89693c0c4c5b769f31bc5c3e60130d0cac1abab4f884f42a7fc69aa",
+  "crc32_bitmap": "b119fb7a",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
