@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 16:39:24",
+  "generated_at": "2026-12-23 16:40:24",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-23 16:39:07",
+  "as_of": "2026-12-23 16:40:07",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -88,7 +88,7 @@
       "pct": 1.63,
       "volume": 11811617187.0,
       "turnover": 182585827140.00003,
-      "time": "2026-12-23T16:39:07+08:00",
+      "time": "2026-12-23T16:40:07+08:00",
       "source": "tencent",
       "cells": [
         "22,593.49",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "a03acbc33cbe805f9a6f54ac54674ecc0a9c5333e8adc1ecd376ff58b04e9d1d",
-  "crc32_bitmap": "081698d4",
+  "sha256": "9bd3fdae7629f540f262c08f6dbf2753b1e0cbb5550b7ee2d70c5ce8976ca79f",
+  "crc32_bitmap": "887cd2a2",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
