@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 05:15:17",
+  "generated_at": "2026-12-25 05:28:18",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -137,14 +137,14 @@
       "name": "纳斯达克",
       "last": 25187.15,
       "pct": 0.63,
-      "volume": 6135702506.0,
+      "volume": 6145459908.0,
       "turnover": null,
       "time": "2026-12-24T14:15:59-05:00",
       "source": "tencent",
       "cells": [
         "25,187.15",
         "+0.63%",
-        "61.4亿",
+        "61.5亿",
         "--"
       ]
     },
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "27df2b28594ee803cea4a029f06bc680fcd0d048c20f1e27fa82e67e1a54dd92",
-  "crc32_bitmap": "56f13f1b",
+  "sha256": "719620579c901860497c8b93bc9d233005918d1f9061252493c405b4804f4a32",
+  "crc32_bitmap": "045bbe86",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
