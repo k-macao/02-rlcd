@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 08:01:17",
+  "generated_at": "2026-12-25 08:02:17",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-25 08:00:05",
+  "as_of": "2026-12-25 08:01:05",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -203,15 +203,15 @@
       "market": "日",
       "key": "N225",
       "name": "日经225",
-      "last": 60493.36,
-      "pct": -0.2,
+      "last": 60444.46,
+      "pct": -0.28,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-25T08:00:05+08:00",
+      "time": "2026-12-25T08:01:05+08:00",
       "source": "tencent",
       "cells": [
-        "60,493.36",
-        "-0.20%",
+        "60,444.46",
+        "-0.28%",
         "--",
         "--"
       ]
@@ -224,7 +224,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-25T08:46:17+09:00",
+      "time": "2026-12-25T08:47:17+09:00",
       "source": "naver_jp",
       "cells": [
         "3,925.33",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "28ddabf86d9ba322f3665dae1d633e526c68e347e0f00d270b856c8144d0ae98",
-  "crc32_bitmap": "ceeadf65",
+  "sha256": "1dc3911008712c72f1acb83bcaea3623e5d1615bb7f0aeddc7f5be6c0dd5c426",
+  "crc32_bitmap": "fc42e665",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
