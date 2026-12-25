@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 09:03:17",
+  "generated_at": "2026-12-25 09:03:39",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-25 09:02:00",
+  "as_of": "2026-12-25 09:03:00",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -203,16 +203,16 @@
       "market": "日",
       "key": "N225",
       "name": "日经225",
-      "last": 60557.71,
+      "last": 60553.9,
       "pct": -0.1,
-      "volume": 346324000.0,
+      "volume": 346936000.0,
       "turnover": null,
-      "time": "2026-12-25T09:02:00+08:00",
+      "time": "2026-12-25T09:03:00+08:00",
       "source": "tencent",
       "cells": [
-        "60,557.71",
+        "60,553.90",
         "-0.10%",
-        "3.46亿",
+        "3.47亿",
         "--"
       ]
     },
@@ -220,16 +220,16 @@
       "market": "日",
       "key": "TOPX",
       "name": "东证指数",
-      "last": 3925.0,
-      "pct": -0.01,
-      "volume": 542656000.0,
+      "last": 3925.41,
+      "pct": 0.0,
+      "volume": 543687000.0,
       "turnover": null,
-      "time": "2026-12-25T09:48:17+09:00",
+      "time": "2026-12-25T09:48:35+09:00",
       "source": "naver_jp",
       "cells": [
-        "3,925.00",
-        "-0.01%",
-        "5.43亿",
+        "3,925.41",
+        "0.00%",
+        "5.44亿",
         "--"
       ]
     }
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "71332ef9424bfea05c148fb6f1d27ab32329d8918b46d351fd18ce3a1d6db842",
-  "crc32_bitmap": "2752a087",
+  "sha256": "1d898e322d89e3496d2b6281ffebc3d2d7d5b3f57769a523d36a621076dc6a06",
+  "crc32_bitmap": "967744a8",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
