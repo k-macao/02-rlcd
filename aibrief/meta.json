@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 16:14:53",
+  "generated_at": "2026-12-27 15:35:31",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,13 +9,13 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-25 16:14:36",
+  "as_of": "2026-12-25 16:14:51",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
   "sources": {
     "tencent": true,
-    "sina": true,
+    "sina": false,
     "naver_kr": true,
     "naver_jp": true
   },
@@ -71,7 +71,7 @@
       "pct": -2.18,
       "volume": 14596530600.0,
       "turnover": 304665020000.0,
-      "time": "2026-12-25T16:13:51+08:00",
+      "time": "2026-12-25T16:14:51+08:00",
       "source": "tencent",
       "cells": [
         "2,189.33",
@@ -86,14 +86,14 @@
       "name": "恒生指数",
       "last": 22697.41,
       "pct": 0.46,
-      "volume": 9508381180.0,
+      "volume": null,
       "turnover": 93402677650.0,
       "time": "2026-12-24T18:30:49+08:00",
       "source": "tencent",
       "cells": [
         "22,697.41",
         "+0.46%",
-        "95.1亿",
+        "--",
         "934亿"
       ]
     },
@@ -103,14 +103,14 @@
       "name": "恒生科技",
       "last": 3621.78,
       "pct": 0.81,
-      "volume": 792254592.0,
+      "volume": null,
       "turnover": 30353270180.0,
       "time": "2026-12-24T11:59:59+08:00",
       "source": "tencent",
       "cells": [
         "3,621.78",
         "+0.81%",
-        "7.92亿",
+        "--",
         "304亿"
       ]
     },
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "adf509b6307fb5094d344a09aff4c2c58a566af9a985c6fd264cdadc336216f6",
-  "crc32_bitmap": "adb3e513",
+  "sha256": "ba74a3840fe5c91ca61400c970c1f6ea31fb8f902ce62c6701b1b2db43939bf2",
+  "crc32_bitmap": "436b83c1",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
