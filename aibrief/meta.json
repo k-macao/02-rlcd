@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 03:10:54",
+  "generated_at": "2026-12-30 03:11:53",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-30 03:10:41",
+  "as_of": "2026-12-30 03:11:39",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -118,16 +118,16 @@
       "market": "美",
       "key": "usDJI",
       "name": "道琼斯",
-      "last": 50428.36,
+      "last": 50425.48,
       "pct": -0.11,
-      "volume": 189374040.0,
+      "volume": 189824246.0,
       "turnover": null,
-      "time": "2026-12-29T14:10:41-05:00",
+      "time": "2026-12-29T14:11:39-05:00",
       "source": "tencent",
       "cells": [
-        "50,428.36",
+        "50,425.48",
         "-0.11%",
-        "1.89亿",
+        "1.90亿",
         "--"
       ]
     },
@@ -135,16 +135,16 @@
       "market": "美",
       "key": "usIXIC",
       "name": "纳斯达克",
-      "last": 24918.05,
+      "last": 24918.14,
       "pct": -0.69,
-      "volume": 4624558959.0,
+      "volume": 4632965717.0,
       "turnover": null,
-      "time": "2026-12-29T14:10:41-05:00",
+      "time": "2026-12-29T14:11:39-05:00",
       "source": "tencent",
       "cells": [
-        "24,918.05",
+        "24,918.14",
         "-0.69%",
-        "46.2亿",
+        "46.3亿",
         "--"
       ]
     },
@@ -152,16 +152,16 @@
       "market": "美",
       "key": "usINX",
       "name": "标普500",
-      "last": 7386.3,
+      "last": 7386.01,
       "pct": -0.44,
-      "volume": 913314269.0,
+      "volume": 915854810.0,
       "turnover": null,
-      "time": "2026-12-29T14:10:41-05:00",
+      "time": "2026-12-29T14:11:39-05:00",
       "source": "tencent",
       "cells": [
-        "7,386.30",
+        "7,386.01",
         "-0.44%",
-        "9.13亿",
+        "9.16亿",
         "--"
       ]
     },
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "dfd0330615e9068e1ce6f18f5926821eef2ddd1477024346d956199cb75487af",
-  "crc32_bitmap": "55797652",
+  "sha256": "fb3813f62060414d72ac3fa5bde94b4897f003e5f538b4ccb4f6a6f680a9f934",
+  "crc32_bitmap": "a80ddc5c",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
