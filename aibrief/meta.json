@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 11:31:06",
+  "generated_at": "2026-12-31 11:32:05",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-31 11:31:04",
+  "as_of": "2026-12-31 11:32:02",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -25,7 +25,7 @@
     "naver_kr": "Naver 金融（韩国）",
     "naver_jp": "Naver 金融（日本）"
   },
-  "two_market_turnover": 785185350000.0,
+  "two_market_turnover": 785190080000.0,
   "volume_unit": "股",
   "turnover_unit": "本币",
   "rows": [
@@ -37,7 +37,7 @@
       "pct": 0.15,
       "volume": 27422674400.0,
       "turnover": 352773620000.0,
-      "time": "2026-12-31T11:31:03+08:00",
+      "time": "2026-12-31T11:32:00+08:00",
       "source": "tencent",
       "cells": [
         "3,589.09",
@@ -52,9 +52,9 @@
       "name": "深证成指",
       "last": 10423.7,
       "pct": 0.96,
-      "volume": 32971698200.0,
-      "turnover": 432411730000.0,
-      "time": "2026-12-31T11:30:03+08:00",
+      "volume": 32971813000.0,
+      "turnover": 432416460000.0,
+      "time": "2026-12-31T11:31:48+08:00",
       "source": "tencent",
       "cells": [
         "10,423.70",
@@ -69,9 +69,9 @@
       "name": "创业板指",
       "last": 2205.6,
       "pct": 0.47,
-      "volume": 9150836000.0,
-      "turnover": 187172560000.0,
-      "time": "2026-12-31T11:30:03+08:00",
+      "volume": 9150950800.0,
+      "turnover": 187177290000.0,
+      "time": "2026-12-31T11:31:03+08:00",
       "source": "tencent",
       "cells": [
         "2,205.60",
@@ -84,34 +84,34 @@
       "market": "港",
       "key": "hkHSI",
       "name": "恒生指数",
-      "last": 22667.54,
-      "pct": -0.25,
-      "volume": 6458077290.0,
-      "turnover": 81245647740.0,
-      "time": "2026-12-31T11:31:04+08:00",
+      "last": 22680.47,
+      "pct": -0.19,
+      "volume": 6498968018.0,
+      "turnover": 81751168660.0,
+      "time": "2026-12-31T11:32:02+08:00",
       "source": "tencent",
       "cells": [
-        "22,667.54",
-        "-0.25%",
-        "64.6亿",
-        "812亿"
+        "22,680.47",
+        "-0.19%",
+        "65.0亿",
+        "818亿"
       ]
     },
     {
       "market": "港",
       "key": "hkHSTECH",
       "name": "恒生科技",
-      "last": 3513.66,
-      "pct": -0.33,
-      "volume": 709681817.0,
-      "turnover": 22940452140.0,
-      "time": "2026-12-31T11:31:04+08:00",
+      "last": 3516.11,
+      "pct": -0.26,
+      "volume": 714787487.0,
+      "turnover": 23080933060.0,
+      "time": "2026-12-31T11:32:02+08:00",
       "source": "tencent",
       "cells": [
-        "3,513.66",
-        "-0.33%",
-        "7.10亿",
-        "229亿"
+        "3,516.11",
+        "-0.26%",
+        "7.15亿",
+        "231亿"
       ]
     },
     {
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "f71e4c5b3ec57b5c662e00f8dd1f23f74491baf29b4cac681b46f2ba5d445fa0",
-  "crc32_bitmap": "307f7ee8",
+  "sha256": "4549a709abaf3a6e88ded866db3f113496dc91aba54d0043a3804ae554f9de2e",
+  "crc32_bitmap": "4bd2891a",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
