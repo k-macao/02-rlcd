@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 09:03:05",
+  "generated_at": "2026-12-31 09:04:05",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-31 09:03:04",
+  "as_of": "2026-12-31 09:04:04",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -88,7 +88,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": 80082160.0,
-      "time": "2026-12-31T09:03:04+08:00",
+      "time": "2026-12-31T09:04:04+08:00",
       "source": "tencent",
       "cells": [
         "22,723.81",
@@ -105,7 +105,7 @@
       "pct": 0.0,
       "volume": null,
       "turnover": null,
-      "time": "2026-12-31T09:03:04+08:00",
+      "time": "2026-12-31T09:04:04+08:00",
       "source": "tencent",
       "cells": [
         "3,525.40",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "3304e14f4c1eea20982d8a470c1255089175f51786930dd11a7bf2908148efae",
-  "crc32_bitmap": "b1d869be",
+  "sha256": "52e60360f8e24a4c4b9bcf543424eef8bf86682723f68ee408b9d583f20a72e3",
+  "crc32_bitmap": "50f5bc78",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
