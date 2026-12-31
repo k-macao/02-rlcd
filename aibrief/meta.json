@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 09:28:05",
+  "generated_at": "2026-12-31 09:29:05",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-31 09:28:02",
+  "as_of": "2026-12-31 09:29:02",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -37,7 +37,7 @@
       "pct": -0.15,
       "volume": 1181780600.0,
       "turnover": 3880830000.0,
-      "time": "2026-12-31T09:28:00+08:00",
+      "time": "2026-12-31T09:29:00+08:00",
       "source": "tencent",
       "cells": [
         "3,578.37",
@@ -54,7 +54,7 @@
       "pct": -0.22,
       "volume": 585290900.0,
       "turnover": 5472630000.0,
-      "time": "2026-12-31T09:27:48+08:00",
+      "time": "2026-12-31T09:28:48+08:00",
       "source": "tencent",
       "cells": [
         "10,301.85",
@@ -71,7 +71,7 @@
       "pct": -0.32,
       "volume": 82412300.0,
       "turnover": 1619380000.0,
-      "time": "2026-12-31T09:27:03+08:00",
+      "time": "2026-12-31T09:28:03+08:00",
       "source": "tencent",
       "cells": [
         "2,188.27",
@@ -88,7 +88,7 @@
       "pct": -0.66,
       "volume": 77011639.0,
       "turnover": 796784440.0,
-      "time": "2026-12-31T09:28:02+08:00",
+      "time": "2026-12-31T09:29:02+08:00",
       "source": "tencent",
       "cells": [
         "22,573.67",
@@ -105,7 +105,7 @@
       "pct": -0.91,
       "volume": 5460176.0,
       "turnover": 421531520.0,
-      "time": "2026-12-31T09:28:02+08:00",
+      "time": "2026-12-31T09:29:02+08:00",
       "source": "tencent",
       "cells": [
         "3,493.44",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "46522993aede4bb85ed7ad93370a00ff31a374e349536215c1dc6bacbd08c693",
-  "crc32_bitmap": "65e89b05",
+  "sha256": "f55478fc90539dd69a10976800640faf6455ab8d82dc69a89cf3638c121be42d",
+  "crc32_bitmap": "35f8483d",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
