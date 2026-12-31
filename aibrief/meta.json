@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 13:41:27",
+  "generated_at": "2026-12-31 13:42:27",
   "timezone": "Asia/Shanghai",
   "panel": "market",
   "markets": [
@@ -9,7 +9,7 @@
     "韩",
     "日"
   ],
-  "as_of": "2026-12-31 13:41:24",
+  "as_of": "2026-12-31 13:42:24",
   "demo": false,
   "live_rows": 12,
   "total_rows": 12,
@@ -25,7 +25,7 @@
     "naver_kr": "Naver 金融（韩国）",
     "naver_jp": "Naver 金融（日本）"
   },
-  "two_market_turnover": 941659490000.0,
+  "two_market_turnover": 945419950000.0,
   "volume_unit": "股",
   "turnover_unit": "本币",
   "rows": [
@@ -33,51 +33,51 @@
       "market": "A",
       "key": "sh000001",
       "name": "上证指数",
-      "last": 3594.6,
-      "pct": 0.31,
-      "volume": 32440637900.0,
-      "turnover": 427359680000.0,
-      "time": "2026-12-31T13:41:24+08:00",
+      "last": 3596.4,
+      "pct": 0.36,
+      "volume": 32586053000.0,
+      "turnover": 429257640000.0,
+      "time": "2026-12-31T13:42:24+08:00",
       "source": "tencent",
       "cells": [
-        "3,594.60",
-        "+0.31%",
-        "324亿",
-        "4,274亿"
+        "3,596.40",
+        "+0.36%",
+        "326亿",
+        "4,293亿"
       ]
     },
     {
       "market": "A",
       "key": "sz399001",
       "name": "深证成指",
-      "last": 10429.37,
-      "pct": 1.02,
-      "volume": 38917466200.0,
-      "turnover": 514299810000.0,
-      "time": "2026-12-31T13:41:24+08:00",
+      "last": 10438.96,
+      "pct": 1.11,
+      "volume": 39058974500.0,
+      "turnover": 516162310000.0,
+      "time": "2026-12-31T13:42:24+08:00",
       "source": "tencent",
       "cells": [
-        "10,429.37",
-        "+1.02%",
-        "389亿",
-        "5,143亿"
+        "10,438.96",
+        "+1.11%",
+        "391亿",
+        "5,162亿"
       ]
     },
     {
       "market": "A",
       "key": "sz399006",
       "name": "创业板指",
-      "last": 2206.84,
-      "pct": 0.52,
-      "volume": 10814434200.0,
-      "turnover": 223802010000.0,
-      "time": "2026-12-31T13:41:24+08:00",
+      "last": 2209.49,
+      "pct": 0.64,
+      "volume": 10852148400.0,
+      "turnover": 224590310000.0,
+      "time": "2026-12-31T13:42:24+08:00",
       "source": "tencent",
       "cells": [
-        "2,206.84",
-        "+0.52%",
-        "108亿",
-        "2,238亿"
+        "2,209.49",
+        "+0.64%",
+        "109亿",
+        "2,246亿"
       ]
     },
     {
@@ -88,7 +88,7 @@
       "pct": 0.22,
       "volume": 8647887328.0,
       "turnover": 106829631980.00002,
-      "time": "2026-12-31T13:40:29+08:00",
+      "time": "2026-12-31T13:41:29+08:00",
       "source": "tencent",
       "cells": [
         "22,773.48",
@@ -239,8 +239,8 @@
   "pages": 1,
   "bytes": 15008,
   "page_bytes": 15000,
-  "sha256": "47cfce0cb7f2a58b212ed2cf2be6361a6d01649fb633bd86e65caceb62393e7d",
-  "crc32_bitmap": "4be4d069",
+  "sha256": "78861e7fe49e9921a6bddf412908ad9e9e31fea4d6b2a5880eb1b2fe94a3df7f",
+  "crc32_bitmap": "ba9a759c",
   "font": "AlibabaPuHuiTi-3-55-Regular.ttf",
   "bold_font": "AlibabaPuHuiTi-3-85-Bold.ttf",
   "font_family": "Alibaba PuHuiTi 3.0",
